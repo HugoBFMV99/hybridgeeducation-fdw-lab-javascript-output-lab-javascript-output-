@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title> Demostracion de output en JavaScript</title>
+</head>
+<body>
+  <header>
+    <h1>El siguiente parrafo sera el que modificare con javascript</h1>
+    <button onclick="alert('Hola soy Hugo Mata, bienvenido a mi prueba de javascript')">haz click aqui</button>
+    <p id="prueba"></p>
+    <button onclick="cambiarContenido()">Agregar Contenido</button>
+    <script>
+      console.log("La pagina ha cargado");
+      function cambiarContenido() {
+      document.getElementById("prueba").innerHTML = "Texto actualizado con JavaScript!";
+      }
+    </script>
+  </header>
+</body>
